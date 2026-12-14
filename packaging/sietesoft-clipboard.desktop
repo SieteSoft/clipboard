@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SieteSoft Clipboard
+Comment=Manage clipboard history
+Comment[es]=Gestionar el historial del portapapeles
+Exec=/usr/bin/clipboard
+Icon=edit-paste
+Terminal=false
+Categories=Utility;

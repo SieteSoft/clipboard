@@ -221,7 +221,9 @@ void initializeLanguage(void)
         char *slash = strrchr(path, '/');
         if (slash && (size_t)(slash - path) + 8 < sizeof path) {
             strcpy(slash, "/locale");
-            if (access(path, R_OK) == 0) {
+            struct stat info;
+
+            if (stat(path, &info) == 0 && S_ISDIR(info.st_mode)) {
                 directory = path;
             }
         }
