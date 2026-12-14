@@ -1,0 +1,205 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# SieteSoft Clipboard translations
+# Copyright (C) 2026 Pablo Rodríguez (Elyon)
+# Contact: elyon@sietesoft.com
+
+msgid ""
+msgstr ""
+"Project-Id-Version: SieteSoft Clipboard 1.0.0\n"
+"Report-Msgid-Bugs-To: elyon@sietesoft.com\n"
+"POT-Creation-Date: 2026-12-14 15:36+0000\n"
+"PO-Revision-Date: 2026-12-14 10:00+0100\n"
+"Last-Translator: Pablo Rodríguez (Elyon) <elyon@sietesoft.com>\n"
+"Language: es\n"
+"Language-Team: Spanish\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Select a copy"
+msgstr "Selecciona una copia"
+
+msgid "Daemon unavailable"
+msgstr "Demonio no disponible"
+
+msgid "Copy restored"
+msgstr "Copia restaurada"
+
+msgid "Not restored: history changed or an error occurred. Select again."
+msgstr "No restaurada: historial cambiado o error. Selecciona de nuevo."
+
+msgid "Could not clear history"
+msgstr "Error al vaciar"
+
+msgid "Select a copy (SQLite must be available)"
+msgstr "Selecciona una copia (SQLite debe estar disponible)"
+
+msgid "Operation completed"
+msgstr "Operación completada"
+
+msgid "Could not save changes"
+msgstr "Error al guardar cambios"
+
+msgid "Toggle favorite"
+msgstr "Cambiar favorito"
+
+msgid "Save favorite"
+msgstr "Guardar favorito"
+
+msgid "SieteSoft - Clipboard"
+msgstr "SieteSoft - Portapapeles"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "Saved"
+msgstr "Guardadas"
+
+msgid "Favorites"
+msgstr "Favoritos"
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Restore"
+msgstr "Restaurar"
+
+msgid "Clear history"
+msgstr "Vaciar historial"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Delete saved copy"
+msgstr "Eliminar guardada"
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Could not change shortcut"
+msgstr "No se pudo modificar el atajo"
+
+msgid "GNOME schemas unavailable"
+msgstr "Esquemas GNOME no disponibles"
+
+msgid "Invalid combination. Example: <Control><Alt>v"
+msgstr "Combinación no válida. Ejemplo: <Control><Alt>v"
+
+msgid "Shortcut already used by another custom shortcut"
+msgstr "Atajo ocupado por otro atajo personalizado"
+
+msgid "Shortcut registered"
+msgstr "Atajo registrado"
+
+msgid "Shortcut disabled"
+msgstr "Atajo desactivado"
+
+msgid "Autostart enabled"
+msgstr "Inicio automático activado"
+
+msgid "Autostart disabled"
+msgstr "Inicio automático desactivado"
+
+msgid "Could not change autostart"
+msgstr "No se pudo cambiar el inicio automático"
+
+msgid "Executable not found"
+msgstr "No se encontró el ejecutable"
+
+msgid "Capture paused"
+msgstr "Captura pausada"
+
+msgid "Capture active"
+msgstr "Captura activa"
+
+msgid "Settings - SieteSoft"
+msgstr "Configuración - SieteSoft"
+
+msgid "Global shortcut (GNOME)"
+msgstr "Atajo global (GNOME)"
+
+msgid "Enable / change"
+msgstr "Activar / modificar"
+
+msgid "Disable"
+msgstr "Desactivar"
+
+msgid "Enable autostart"
+msgstr "Activar inicio automático"
+
+msgid "Capture status"
+msgstr "Estado de captura"
+
+msgid "Pause capture"
+msgstr "Pausar captura"
+
+msgid "Resume"
+msgstr "Reanudar"
+
+msgid "Check status"
+msgstr "Consultar estado"
+
+#, python-format
+msgid "%u copies"
+msgstr "%u copias"
+
+#, python-format
+msgid "Incomplete response (%u copies)"
+msgstr "Respuesta incompleta (%u copias)"
+
+msgid "Database unavailable"
+msgstr "Base de datos no disponible"
+
+msgid "SQLite error"
+msgstr "Error de SQLite"
+
+#, python-format
+msgid "Read error (%u copies)"
+msgstr "Error al leer (%u copias)"
+
+msgid "[Clipboard] New copy stored"
+msgstr "[Clipboard] Nueva copia almacenada"
+
+msgid "Clipboard monitor started"
+msgstr "Monitor del portapapeles iniciado"
+
+msgid "Existing socket active or cannot be verified\n"
+msgstr "Socket existente activo o no verificable\n"
+
+#, python-format
+msgid "Could not acquire daemon lock: %s\n"
+msgstr "No se pudo adquirir el bloqueo del demonio: %s\n"
+
+msgid "XDG_RUNTIME_DIR is not private or unavailable\n"
+msgstr "XDG_RUNTIME_DIR no es privado o no está disponible\n"
+
+msgid "Usage: clipboardctl list|get N|clear|exit|pause|resume|status\n"
+msgstr "Uso: clipboardctl list|get N|clear|exit|pause|resume|status\n"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Automatic (system)"
+msgstr "Automático (sistema)"
+
+msgid "Apply language"
+msgstr "Aplicar idioma"
+
+msgid "Reopen the application to apply the language."
+msgstr "Reabre la aplicación para aplicar el idioma."
+
+msgid "Could not save language."
+msgstr "No se pudo guardar el idioma."
+
+#, python-format
+msgid "Version %s"
+msgstr "Versión %s"
+
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "Free software distributed without any warranty. To the extent permitted by applicable law, the author is not liable for damages arising from use, misuse or inability to use this software. See sections 11 and 12 of the GNU GPL version 2."
+msgstr "Software libre distribuido sin ninguna garantía. En la medida permitida por la legislación aplicable, el autor no será responsable de los daños derivados del uso, uso indebido o imposibilidad de utilizar este software. Consulte las cláusulas 11 y 12 de la GPL de GNU versión 2."

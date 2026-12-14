@@ -1,0 +1,205 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# SieteSoft Clipboard translations
+# Copyright (C) 2026 Pablo Rodríguez (Elyon)
+# Contact: elyon@sietesoft.com
+
+msgid ""
+msgstr ""
+"Project-Id-Version: SieteSoft Clipboard 1.0.0\n"
+"Report-Msgid-Bugs-To: elyon@sietesoft.com\n"
+"POT-Creation-Date: 2026-12-14 15:36+0000\n"
+"PO-Revision-Date: 2026-12-14 10:00+0100\n"
+"Last-Translator: Pablo Rodríguez (Elyon) <elyon@sietesoft.com>\n"
+"Language: en\n"
+"Language-Team: English\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Select a copy"
+msgstr "Select a copy"
+
+msgid "Daemon unavailable"
+msgstr "Daemon unavailable"
+
+msgid "Copy restored"
+msgstr "Copy restored"
+
+msgid "Not restored: history changed or an error occurred. Select again."
+msgstr "Not restored: history changed or an error occurred. Select again."
+
+msgid "Could not clear history"
+msgstr "Could not clear history"
+
+msgid "Select a copy (SQLite must be available)"
+msgstr "Select a copy (SQLite must be available)"
+
+msgid "Operation completed"
+msgstr "Operation completed"
+
+msgid "Could not save changes"
+msgstr "Could not save changes"
+
+msgid "Toggle favorite"
+msgstr "Toggle favorite"
+
+msgid "Save favorite"
+msgstr "Save favorite"
+
+msgid "SieteSoft - Clipboard"
+msgstr "SieteSoft - Clipboard"
+
+msgid "History"
+msgstr "History"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Refresh"
+msgstr "Refresh"
+
+msgid "Restore"
+msgstr "Restore"
+
+msgid "Clear history"
+msgstr "Clear history"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Delete saved copy"
+msgstr "Delete saved copy"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Could not change shortcut"
+msgstr "Could not change shortcut"
+
+msgid "GNOME schemas unavailable"
+msgstr "GNOME schemas unavailable"
+
+msgid "Invalid combination. Example: <Control><Alt>v"
+msgstr "Invalid combination. Example: <Control><Alt>v"
+
+msgid "Shortcut already used by another custom shortcut"
+msgstr "Shortcut already used by another custom shortcut"
+
+msgid "Shortcut registered"
+msgstr "Shortcut registered"
+
+msgid "Shortcut disabled"
+msgstr "Shortcut disabled"
+
+msgid "Autostart enabled"
+msgstr "Autostart enabled"
+
+msgid "Autostart disabled"
+msgstr "Autostart disabled"
+
+msgid "Could not change autostart"
+msgstr "Could not change autostart"
+
+msgid "Executable not found"
+msgstr "Executable not found"
+
+msgid "Capture paused"
+msgstr "Capture paused"
+
+msgid "Capture active"
+msgstr "Capture active"
+
+msgid "Settings - SieteSoft"
+msgstr "Settings - SieteSoft"
+
+msgid "Global shortcut (GNOME)"
+msgstr "Global shortcut (GNOME)"
+
+msgid "Enable / change"
+msgstr "Enable / change"
+
+msgid "Disable"
+msgstr "Disable"
+
+msgid "Enable autostart"
+msgstr "Enable autostart"
+
+msgid "Capture status"
+msgstr "Capture status"
+
+msgid "Pause capture"
+msgstr "Pause capture"
+
+msgid "Resume"
+msgstr "Resume"
+
+msgid "Check status"
+msgstr "Check status"
+
+#, python-format
+msgid "%u copies"
+msgstr "%u copies"
+
+#, python-format
+msgid "Incomplete response (%u copies)"
+msgstr "Incomplete response (%u copies)"
+
+msgid "Database unavailable"
+msgstr "Database unavailable"
+
+msgid "SQLite error"
+msgstr "SQLite error"
+
+#, python-format
+msgid "Read error (%u copies)"
+msgstr "Read error (%u copies)"
+
+msgid "[Clipboard] New copy stored"
+msgstr "[Clipboard] New copy stored"
+
+msgid "Clipboard monitor started"
+msgstr "Clipboard monitor started"
+
+msgid "Existing socket active or cannot be verified\n"
+msgstr "Existing socket active or cannot be verified\n"
+
+#, python-format
+msgid "Could not acquire daemon lock: %s\n"
+msgstr "Could not acquire daemon lock: %s\n"
+
+msgid "XDG_RUNTIME_DIR is not private or unavailable\n"
+msgstr "XDG_RUNTIME_DIR is not private or unavailable\n"
+
+msgid "Usage: clipboardctl list|get N|clear|exit|pause|resume|status\n"
+msgstr "Usage: clipboardctl list|get N|clear|exit|pause|resume|status\n"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Automatic (system)"
+msgstr "Automatic (system)"
+
+msgid "Apply language"
+msgstr "Apply language"
+
+msgid "Reopen the application to apply the language."
+msgstr "Reopen the application to apply the language."
+
+msgid "Could not save language."
+msgstr "Could not save language."
+
+#, python-format
+msgid "Version %s"
+msgstr "Version %s"
+
+
+msgid "About"
+msgstr "About"
+
+msgid "Free software distributed without any warranty. To the extent permitted by applicable law, the author is not liable for damages arising from use, misuse or inability to use this software. See sections 11 and 12 of the GNU GPL version 2."
+msgstr "Free software distributed without any warranty. To the extent permitted by applicable law, the author is not liable for damages arising from use, misuse or inability to use this software. See sections 11 and 12 of the GNU GPL version 2."
